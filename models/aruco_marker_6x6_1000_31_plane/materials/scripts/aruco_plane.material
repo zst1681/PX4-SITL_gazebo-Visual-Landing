@@ -1,0 +1,14 @@
+material px4/aruco_6x6_1000_31
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture 6x6_1000-31.png
+      }
+    }
+  }
+}

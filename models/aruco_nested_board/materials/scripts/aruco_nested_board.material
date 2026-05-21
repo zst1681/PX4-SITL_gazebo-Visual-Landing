@@ -1,0 +1,74 @@
+material px4/aruco_nested_31
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture 6x6_1000-31.png
+      }
+    }
+  }
+}
+
+material px4/aruco_nested_32
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture 6x6_1000-32.png
+      }
+    }
+  }
+}
+
+material px4/aruco_nested_33
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture 6x6_1000-33.png
+      }
+    }
+  }
+}
+
+material px4/aruco_nested_34
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture 6x6_1000-34.png
+      }
+    }
+  }
+}
+
+material px4/aruco_nested_35
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture 6x6_1000-35.png
+      }
+    }
+  }
+}

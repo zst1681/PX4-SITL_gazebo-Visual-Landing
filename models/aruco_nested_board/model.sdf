@@ -1,0 +1,116 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="aruco_nested_board">
+    <static>true</static>
+    <pose>0 0 0.005 0 0 0</pose>
+
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>1.0 1.0 0.01</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="board_base">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>1.0 1.0 0.01</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+
+      <visual name="outer_marker_ne">
+        <pose>0.28 0.28 0.0055 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.30 0.30 0.001</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_nested_board/materials/scripts</uri>
+            <uri>model://aruco_nested_board/materials/textures</uri>
+            <name>px4/aruco_nested_31</name>
+          </script>
+        </material>
+      </visual>
+
+      <visual name="outer_marker_nw">
+        <pose>-0.28 0.28 0.0055 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.30 0.30 0.001</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_nested_board/materials/scripts</uri>
+            <uri>model://aruco_nested_board/materials/textures</uri>
+            <name>px4/aruco_nested_32</name>
+          </script>
+        </material>
+      </visual>
+
+      <visual name="outer_marker_sw">
+        <pose>-0.28 -0.28 0.0055 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.30 0.30 0.001</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_nested_board/materials/scripts</uri>
+            <uri>model://aruco_nested_board/materials/textures</uri>
+            <name>px4/aruco_nested_33</name>
+          </script>
+        </material>
+      </visual>
+
+      <visual name="outer_marker_se">
+        <pose>0.28 -0.28 0.0055 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.30 0.30 0.001</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_nested_board/materials/scripts</uri>
+            <uri>model://aruco_nested_board/materials/textures</uri>
+            <name>px4/aruco_nested_34</name>
+          </script>
+        </material>
+      </visual>
+
+      <visual name="inner_marker_center">
+        <pose>0 0 0.0058 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.20 0.20 0.001</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_nested_board/materials/scripts</uri>
+            <uri>model://aruco_nested_board/materials/textures</uri>
+            <name>px4/aruco_nested_35</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
